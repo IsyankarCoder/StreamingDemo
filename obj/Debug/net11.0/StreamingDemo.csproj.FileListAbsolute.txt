@@ -1,0 +1,14 @@
+C:\Repo\NETCORE\Konsol\StreamingDemo\bin\Debug\net11.0\StreamingDemo.exe
+C:\Repo\NETCORE\Konsol\StreamingDemo\bin\Debug\net11.0\StreamingDemo.deps.json
+C:\Repo\NETCORE\Konsol\StreamingDemo\bin\Debug\net11.0\StreamingDemo.runtimeconfig.json
+C:\Repo\NETCORE\Konsol\StreamingDemo\bin\Debug\net11.0\StreamingDemo.dll
+C:\Repo\NETCORE\Konsol\StreamingDemo\bin\Debug\net11.0\StreamingDemo.pdb
+C:\Repo\NETCORE\Konsol\StreamingDemo\obj\Debug\net11.0\StreamingDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repo\NETCORE\Konsol\StreamingDemo\obj\Debug\net11.0\StreamingDemo.AssemblyInfoInputs.cache
+C:\Repo\NETCORE\Konsol\StreamingDemo\obj\Debug\net11.0\StreamingDemo.AssemblyInfo.cs
+C:\Repo\NETCORE\Konsol\StreamingDemo\obj\Debug\net11.0\StreamingDemo.csproj.CoreCompileInputs.cache
+C:\Repo\NETCORE\Konsol\StreamingDemo\obj\Debug\net11.0\StreamingDemo.dll
+C:\Repo\NETCORE\Konsol\StreamingDemo\obj\Debug\net11.0\refint\StreamingDemo.dll
+C:\Repo\NETCORE\Konsol\StreamingDemo\obj\Debug\net11.0\StreamingDemo.pdb
+C:\Repo\NETCORE\Konsol\StreamingDemo\obj\Debug\net11.0\StreamingDemo.genruntimeconfig.cache
+C:\Repo\NETCORE\Konsol\StreamingDemo\obj\Debug\net11.0\ref\StreamingDemo.dll
